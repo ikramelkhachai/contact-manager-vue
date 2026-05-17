@@ -1,0 +1,17 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "Ahmed Kamale",
+      "email": "ahmed@etablissemen.ma",
+      "phone": "+21211111112"
+    },
+    {
+      "name": "ikram el",
+      "email": "ikram@gmail.com",
+      "phone": "3456789098",
+      "id": "IvzZEzMiaIM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
